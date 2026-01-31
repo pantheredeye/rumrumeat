@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "rumrumeat",
+  "main": "src/worker.tsx",
+  "compatibility_date": "2025-08-21",
+  "compatibility_flags": ["nodejs_compat"],
+
+  "assets": {
+    "binding": "ASSETS"
+  },
+
+  "observability": {
+    "enabled": true
+  },
+
+  // GOOGLE_PLACES_API_KEY stored as secret, not here
+  // Run: pnpm wrangler secret put GOOGLE_PLACES_API_KEY
+  "vars": {}
+}
